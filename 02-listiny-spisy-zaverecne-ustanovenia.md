@@ -184,6 +184,18 @@ Odsek 2 pripúšťa vedenie spisu v listinnej alebo elektronickej podobe; na ele
 
 Odsek 3 vymedzuje obsah spisu: osvedčené odpisy notárskych zápisníc (prvopisy sú v zbierke podľa § 17) a všetky písomnosti, ktoré dokumentujú skutočnosti významné pre danú vec, najmä žiadosti, záznamy (§ 27), doručenky a iné doklady o doručení (§ 28). Súčasťou spisu môže byť aj fotokópia dokladu totožnosti účastníka a listiny preukazujúce existenciu právnickej osoby a spôsob konania za ňu. Tieto podklady umožňujú neskôr preukázať, ako notár overil totožnosť a oprávnenie konajúcich osôb.
 
+#### K odseku 3. Kedy sú listiny z iného spisu súčasťou notárskeho spisu?
+
+**Odkaz na súvisiaci spis.** Pri osvedčení vyhlásenia o vydržaní z 26. augusta 2020 notár vyznačil na obale spisu N 279/2020 súvis so spisom N 183/2020. V bode 8 zápisnice naň odkázal ako na miesto, kde sa podľa neho nachádzali potrebné listiny. Disciplinárny senát rozlíšil údaj o tom, kde možno listiny nájsť, a ich začlenenie do spisu k danému úkonu. Samotný odkaz nestačil. Senát napokon nepovažoval za potrebné vykonať dôkaz druhým spisom. Predmetom konania bolo vedenie spisu, bez posúdenia, či účastník vlastnícke právo vydržal (body 44 až 47, 50, 51 a 61).
+
+**Spôsob začlenenia.** Slovo „tvoria“ v odseku 3 podľa súdu ponecháva priestor na voľbu spôsobu, akým sa listiny stanú súčasťou spisu. Notár mohol napríklad založiť osvedčené kópie, skutočne pripojiť druhý spis alebo jeho relevantnú časť, prípadne vytvoriť spoločný zberný spis. Povinnosť podľa odseku 1 založiť spis ku každému pridelenému číslu registra N nezbavovala notára povinnosti začleniť potrebné listiny do spisu k danému úkonu. Listiny potrebné k úkonu však nemohli zostať len v inom, nepripojenom spise (body 48 až 50, 55 a 57).
+
+**Hranica disciplinárnej zodpovednosti.** Súd zistil porušenie povinnosti, ale notára spod disciplinárneho návrhu oslobodil. Nešlo o opätovné porušenie a pochybenie za daných okolností nedosiahlo potrebnú závažnosť. Práve odkazy na druhý spis, ktoré na splnenie povinnosti nestačili, mali význam pri hodnotení pochybenia. Senát prihliadol aj na čiastočnú neurčitosť úpravy a na pochybnosti vyvolané znením § 4 ods. 2 Notárskeho poriadku. Výslovne ponechal otvorenú možnosť odlišného záveru pri podobnom pochybení za iných okolností (výrok I, body 52 až 56 a 62 až 64).
+
+**Časová súvislosť.** Súd vychádzal z vtedajšieho § 63 ods. 1 písm. a) Notárskeho poriadku v spojení s povinnosťou odbornej starostlivosti (body 39, 42 a 63). Ustanovenie § 63 bolo od 1. mája 2021 vypustené [čl. III bodom 6 v spojení s čl. IV zákona č. 68/2021 Z. z.](https://www.slov-lex.sk/static/SK/ZZ/2021/68/vyhlasene_znenie.html).
+
+Najvyšší správny súd Slovenskej republiky, rozhodnutie z 23. 10. 2023, sp. zn. 33D/23/2022, ECLI:SK:NSSSR:2023:9622200203.1, výrok I a body 39 až 57, 61 až 64.
+
 ### § 24 — Spisový obal
 
 **Znenie predpisu:**
